@@ -1,0 +1,73 @@
+# ─── Obsidian ────────────────────────────────────────────────────────
+# Editor state, settings and downloaded themes. The notes are the
+# content; nothing under .obsidian/ is needed to read them, so the whole
+# directory stays out of version control.
+.obsidian/
+.trash/
+
+# ─── Claude Code ─────────────────────────────────────────────────────
+# Machine-local settings plus the temp files written during saves.
+.claude/
+
+# ─── Python ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ─── Compiled C artifacts from lab starters ──────────────────────────
+*.o
+*.out
+*.exe
+a.out
+# Preprocessor / assembler intermediates from `gcc -E` and `gcc -S`.
+*.i
+*.s
+# Extensionless ELF binaries left in the PROG 101 week 0 folders (build
+# output with no tracked sources).
+/1. PROG 101/week0/lab0/buggy
+/1. PROG 101/week0/lab0/hello
+/1. PROG 101/week0/lab0/hello_full
+/1. PROG 101/week0/lab0/temperature
+/1. PROG 101/week0/ps0/fixed
+/1. PROG 101/week0/ps0/greet
+/1. PROG 101/week0/ps0/hello
+/1. PROG 101/week0/ps0/info
+# Extensionless binaries from the week 1 Problem Set 1 Makefile.
+/1. PROG 101/week1/ps1/limits
+/1. PROG 101/week1/ps1/predictions
+/1. PROG 101/week1/ps1/floats
+/1. PROG 101/week1/ps1/overflow
+# Extensionless binaries from the week 1 Lab 1 Makefile.
+/1. PROG 101/week1/lab1/explore
+/1. PROG 101/week1/lab1/sizes
+# Extensionless binaries from the week 2 Problem Set 2 / Lab 2 Makefiles.
+/1. PROG 101/week2/ps2/flags
+/1. PROG 101/week2/lab2/precedence
+/1. PROG 101/week2/lab2/ub
+/1. PROG 101/week2/lab2/overflow
+/1. PROG 101/week2/lab2/shift
+/1. PROG 101/week2/lab2/fallthrough
+/1. PROG 101/week2/lab2/collatz
+/1. PROG 101/week2/lab2/dowhile
+/1. PROG 101/week2/lab2/wordcount
+# Extensionless binaries from the week 3 Problem Set 3 / Lab 3 Makefiles.
+/1. PROG 101/week3/ps3/stats
+/1. PROG 101/week3/lab3/stack
+/1. PROG 101/week3/lab3/pbv
+/1. PROG 101/week3/lab3/duration
+/1. PROG 101/week3/lab3/prog
+/1. PROG 101/week3/lab3/asrt
+/1. PROG 101/week3/lab3/asrt_ndebug
+/1. PROG 101/week3/lab3/dangling
+/1. PROG 101/week3/lab3/dangling2
+/1. PROG 101/week3/lab3/dangling2_asan
+/1. PROG 101/week3/lab3/badprog
+
+# ─── OS noise ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── Practice ───────────────────────────────────────────────────────
+practice/
