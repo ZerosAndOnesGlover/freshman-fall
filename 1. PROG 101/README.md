@@ -13,8 +13,8 @@ PROG 101 covers structured programming in C, from the compilation model and type
 | 0 | The compilation model, tool-chain (gcc, make, GDB) and a first C program |
 | 1 | Types, variables, memory and number representation |
 | 2 | Operators, expressions, evaluation order and control flow |
-| 3 | Functions, pass-by-value, the call stack and multi-file programs |
-| 4 | Arrays, strings and bounded string functions |
+| 3 | Functions, pass-by-value, the call stack and multi-file programs — `week3/Quiz 2.md`, `week3/PS 3.md`, `week3/Lab 3.md` |
+| 4 | Arrays, strings and bounded string functions — `week4/Quiz 3.md`, `week4/PS 4.md`, `week4/Lab 4.md` |
 | 5 | Pointers: pass-by-pointer, arithmetic, `NULL` and `const` |
 | 6 | The process memory map, dynamic memory and ownership |
 | 7 | Structures, unions, enums, bitfields and linked lists |
@@ -38,7 +38,7 @@ Each course folder has `week0/` … `week12/`, one per teaching week, and each `
 | Midterms | 100 | `week6/Midterm 1.md`, `week10/Midterm 2.md` |
 | Final Exam | 100 | `week12/Final Exam.md` |
 
-Every program is plain C11 and builds with `make`; default flags are `-Wall -Wextra -g -std=c11`, with later weeks adding `-Werror -pedantic`. Lab N meets in the week after its material is covered. Quizzes are filed in the week *after* the material, so Quiz 0 is in `week0/` but Quiz 1 and Quiz 2 are in `week2/` and `week3/`.
+Every program is plain C11 and builds with `make`; default flags are `-Wall -Wextra -g -std=c11`, with later weeks adding `-Werror -pedantic`. Lab N meets in the week after its material is covered. Quizzes are filed in the week *after* the material, so Quiz 0 is in `week0/` but Quiz 1 and Quiz 2 are in `week2/` and `week3/`. Week 2 files: `week2/ps2/` (`flags.c`, `Makefile`) and `week2/lab2/` (the lab C files and `Makefile`); write-ups use `week2/PS 2.md`, `week2/Lab 2.md`, `week2/Quiz 1.md`.
 
 ---
 

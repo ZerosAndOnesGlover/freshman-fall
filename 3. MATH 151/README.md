@@ -12,9 +12,9 @@ MATH 151 covers the discrete mathematics that underpins computer science: logic 
 |---|---|
 | 0 | Propositional logic |
 | 1 | Predicates and quantifiers |
-| 2 | Proof techniques |
-| 3 | Induction |
-| 4 | Sets |
+| 2 | Proof techniques — `week2/PS 2.md`, `week2/Lab 2.md` (Quiz 2 is in `week2/` in course materials but its answer sheet is in `week1/Quiz 2.md`) |
+| 3 | Induction — `week3/Quiz 3.md`, `week3/PS 3.md`, `week3/Lab 3.md` |
+| 4 | Sets — `week4/Quiz 4.md`, `week4/PS 4.md`, `week4/Lab 4.md` |
 | 5 | Functions |
 | 6 | Relations |
 | 7 | Counting |

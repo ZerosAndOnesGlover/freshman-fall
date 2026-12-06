@@ -10,11 +10,11 @@ MATH 141 is the first calculus course: limits and continuity, the derivative and
 
 | Week | Topic |
 |---|---|
-| 0 | Algebra and functions review |
+| 0 | Functions, algebra, exponentials, logarithms and trigonometry review |
 | 1 | Limits |
-| 2 | Continuity and the Intermediate Value Theorem |
-| 3 | The definition of the derivative |
-| 4 | Differentiation rules and the chain rule |
+| 2 | Continuity and the Intermediate Value Theorem — `week2/Quiz 02.md`, `week2/PS 2.md`, `week2/Lab 2.md` |
+| 3 | The definition of the derivative — `week3/Quiz 03.md`, `week3/PS 3.md`, `week3/Lab 3.md` |
+| 4 | Differentiation rules and the chain rule — `week4/Quiz 04.md`, `week4/PS 4.md`, `week4/Lab 4.md` |
 | 5 | Implicit differentiation, logarithmic differentiation and related rates |
 | 6 | Extrema, the Mean Value Theorem and L'Hôpital's rule |
 | 7 | Curve shape, curve sketching and applied optimisation |

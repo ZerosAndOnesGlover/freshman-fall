@@ -12,9 +12,9 @@ CS 101 is the first programming course of the programme, taught in Python. It mo
 |---|---|
 | 0 | What computer science is; the Python environment and REPL; values, types and expressions |
 | 1 | Data types, variables, expressions and operators |
-| 2 | Conditionals and loops |
-| 3 | Functions, scope and the call stack |
-| 4 | Recursion |
+| 2 | Conditionals and loops — `week2/Lab 2.md`, `week2/PS 2.md`, `week2/Quiz 2.md` |
+| 3 | Functions, scope and the call stack — `week3/Lab 3.md`, `week3/PS 3.md`, `week3/Quiz 3.md` |
+| 4 | Recursion — `week4/Lab 4.md`, `week4/PS 4.md`, `week4/Quiz 4.md` |
 | 5 | Searching and sorting |
 | 6 | Algorithm analysis: Big-O and recurrences |
 | 7 | Abstract data types: dynamic arrays, linked lists, stacks and queues |
@@ -40,7 +40,7 @@ Each course folder has `week0/` … `week12/`, one per teaching week, and each `
 | Projects 1–2 | 10% | `week7/Project 1.md`, `week12/Project 2.md` |
 | Quizzes (Quiz 0–11) | formative, 0% | `weekN/Quiz N.md` |
 
-Week 0 has the graded Lab 0 and the ungraded Quiz 0 self-assessment. Each sheet is filed in the same week as its handout: Lab N in `weekN/` although it meets on the Tuesday of week N + 1, Quiz N in `weekN/` although it covers week N − 1, the midterms in `week6/` and `week10/`, and the final in `week12/`. The code sits flat in `weekN/` beside the sheets, under the file names the handouts give (`ps1.py`, `scope_bugs.py`, …). All code is Python, and only what the lectures have taught by the work's date is used.
+Week 0 has the graded Lab 0 and the ungraded Quiz 0 self-assessment. Each sheet is filed in the same week as its handout: Lab N in `weekN/` although it meets on the Tuesday of week N + 1, Quiz N in `weekN/` although it covers week N − 1, the midterms in `week6/` and `week10/`, and the final in `week12/`. The code sits flat in `weekN/` beside the sheets, under the file names the handouts give (`ps1.py`, `scope_bugs.py`, …). All code is Python, and only what the lectures have taught by the work's date is used. Week 2 files: `week2/ps2.py` and `week2/loops.py` (plus `debug_exercise.py` if you want the before/after record).
 
 ---
 

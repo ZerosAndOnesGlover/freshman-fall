@@ -12,9 +12,9 @@ CS 190 is a seminar on the profession, ethics and culture of computing: the disc
 |---|---|
 | 0 | What is computer science? Careers; CS, software engineering and computer engineering |
 | 1 | The history of computing |
-| 2 | How software gets built: Agile, open source and research labs |
-| 3 | Ethics in computing: the ACM Code |
-| 4 | Algorithmic bias |
+| 2 | How software gets built: Agile, open source and research labs — `week2/Prep 2.md` |
+| 3 | Ethics in computing: the ACM Code — `week3/Prep 3.md`, `week3/Position Paper 1.md` |
+| 4 | Algorithmic bias — `week4/Prep 4.md` |
 | 5 | Privacy and surveillance (GDPR and the Fourth Amendment) |
 | 6 | AI and society (LAWS, deepfakes and large language models) |
 | 7 | Intellectual property |
