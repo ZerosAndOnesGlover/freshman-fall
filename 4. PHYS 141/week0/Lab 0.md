@@ -147,7 +147,7 @@ Accuracy is how close a measurement is to the true or accepted value, while prec
 
 | | |
 |---|---|
-| **Commit hash** | |
+| **Commit hash** | 20644bc |
 
 ## Grading Summary
 
