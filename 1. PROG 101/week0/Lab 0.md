@@ -129,13 +129,13 @@ The value that revealed the bug is `average`.
 
 | | |
 |---|---|
-| **Commit hash** | |
-| **Commit message** | |
+| **Commit hash** | ed56487 |
+| **Commit message** | PROG 101: Lab 0 completed (Week 0) |
 
 **What `git log --oneline` shows:**
 
 ```text
-
+ed56487 PROG 101: Lab 0 completed (Week 0)
 ```
 
 ---
