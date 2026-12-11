@@ -4,9 +4,9 @@ course: PROG 101
 component: Labs
 possible: 0
 score:
-status: ungraded
-submitted:
-source: "LAB 0 Environment Setup.md"
+status: submitted
+submitted: 2026-12-11
+source: LAB 0 Environment Setup.md
 ---
 
 # PROG 101 · Lab 0
@@ -159,8 +159,8 @@ ed56487 PROG 101: Lab 0 completed (Week 0)
 
 | | |
 |---|---|
-| **Completed** | Yes / No |
-| **Checked by** | |
-| **Date** | |
+| **Completed** | Yes |
+| **Checked by** | Claude (TA) |
+| **Date** | 2026-12-11 |
 
-**Notes:**
+**Notes:** Completion-only (possible 0, excluded from the gradebook), so there is no numeric score. All deliverables verified: toolchain present; `hello` and `sum` build and run; `Makefile` builds both and cleans; `buggy.c` fixed and prints `Average: 20`; commit `ed56487`. Minor answer-sheet inaccuracies (Checkpoint 3 `scanf` return, Checkpoint 5 rationale, `hello_manual` label) do not affect completion.
