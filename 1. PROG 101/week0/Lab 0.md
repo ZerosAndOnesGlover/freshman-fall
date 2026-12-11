@@ -32,12 +32,12 @@ source: "LAB 0 Environment Setup.md"
 
 ## Part 1 — Toolchain
 
-| Tool | Command | Version |
-|---|---|---|
-| GCC | `gcc --version` | |
-| GDB | `gdb --version` | |
-| Make | `make --version` | |
-| Git | `git --version` | |
+| Tool | Command          | Version |
+| ---- | ---------------- | ------- |
+| GCC  | `gcc --version`  | 15.2.0  |
+| GDB  | `gdb --version`  | 17.1    |
+| Make | `make --version` | 4.4.1   |
+| Git  | `git --version`  | 2.55.0  |
 
 ---
 
@@ -47,31 +47,31 @@ source: "LAB 0 Environment Setup.md"
 
 Which of the four files are text and which are binary? Which stage produced `hello.o`?
 
-| File | Text or binary? | Produced by |
-|---|---|---|
-| `hello.c` | | |
-| `hello.i` | | |
-| `hello.s` | | |
-| `hello.o` | | |
-| `hello` | | |
-| `hello_manual` | | |
+| File           | Text or binary? | Produced by  |
+| -------------- | --------------- | ------------ |
+| `hello.c`      | Text            | Programmer   |
+| `hello.i`      | Text            | Preprocessor |
+| `hello.s`      | Text            | Compiler     |
+| `hello.o`      | Binary          | Assembler    |
+| `hello`        | Binary          | Linker       |
+| `hello_manual` | Binary          | All stages   |
 
 **Answer:**
-
+`hello.o` was produced by the `Assembler`
 
 
 ### Checkpoint 2
 
 Run `wc -l hello.c hello.i`. Record both numbers, then explain why `hello.i` is so much longer.
 
-| File | Lines |
-|---|---|
-| `hello.c` | |
-| `hello.i` | |
+| File      | Lines |
+| --------- | ----- |
+| `hello.c` | 8     |
+| `hello.i` | 846   |
 
 **Explanation:**
 
-
+The `hello.i` is much longer because it copies the standard library code from the header file into the code.
 
 ---
 
@@ -79,10 +79,10 @@ Run `wc -l hello.c hello.i`. Record both numbers, then explain why `hello.i` is 
 
 **File:** `sum.c`
 
-| Test | Command | Exit code | Output |
-|---|---|---|---|
-| Valid input | `echo "7 2" \| ./sum` | | |
-| Invalid input | `echo "seven two" \| ./sum` | | |
+| Test          | Command                     | Exit code | Output                         |
+| ------------- | --------------------------- | --------- | ------------------------------ |
+| Valid input   | `echo "7 2" \| ./sum`       | 0         | 7 + 2 = 9                      |
+| Invalid input | `echo "seven two" \| ./sum` | 1         | I could not read two integers. |
 
 ### Checkpoint 3
 
@@ -90,7 +90,7 @@ What does `scanf` return for the second test, and why does checking its return v
 
 **Answer:**
 
-
+`scanf` returned 1 because it received invalid input. Checking the return value is good, as it makes us know if our program worked correctly or not.
 
 ---
 
@@ -104,7 +104,7 @@ Run `make` twice in a row without changing any file. What does Make print the se
 
 **Answer:**
 
-
+It outputs `Nothing to be done for 'all'` and that's because no file was changed, so it doesn't recompile the code.
 
 ---
 
@@ -114,15 +114,16 @@ Run `make` twice in a row without changing any file. What does Make print the se
 
 What were `total`, `count`, and `average` at the breakpoint? Which value revealed the bug, and why could the compiler not catch the mistake?
 
-| Variable | Value at breakpoint |
-|---|---|
-| `total` | |
-| `count` | |
-| `average` | |
+| Variable  | Value at breakpoint |
+| --------- | ------------------- |
+| `total`   | 60                  |
+| `count`   | 3                   |
+| `average` | 15                  |
 
 **Answer:**
 
-
+At the break point, `total` = 60, `count` = 3, `average` = 15
+The value that revealed the bug is `average`.
 
 ### Commit
 
