@@ -3,8 +3,8 @@ assessment: Lab 0
 course: CS 101
 component: Labs
 possible: 100
-score:
-status: submitted
+score: 100
+status: graded
 submitted: 2026-12-13
 source: "LAB 0 Environment Setup.md"
 ---
@@ -217,8 +217,10 @@ With `5` and `0`, Python raised `ZeroDivisionError` after printing the sum, diff
 
 | | |
 |---|---|
-| **Score** | ___ / 100 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 100 / 100 |
+| **Percent** | 100 |
+| **Graded** | 2026-12-13 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+Full marks. All three programs run and match the expected output, including the optional absolute-zero block; the REPL table, all four calculator cases, and the division-by-zero explanation are correct. One tiny nit, no points lost: the VS Code row lists the Python version (3.14.2) instead of the extension's version, but that does not affect checkoff.
