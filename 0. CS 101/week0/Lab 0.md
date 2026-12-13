@@ -4,8 +4,8 @@ course: CS 101
 component: Labs
 possible: 100
 score:
-status: not-started
-submitted:
+status: submitted
+submitted: 2026-12-13
 source: "LAB 0 Environment Setup.md"
 ---
 
@@ -160,17 +160,15 @@ git log --oneline
 **Output:**
 
 ```text
+70683d8 Week 0 Lab: Complete environment setup and first programs
+0864cca Week 0 Lab: Add hello world program
 5c76e0c PROG 101: Record TA completion check for Lab 0
 03eb7b5 PROG 101: Record Lab 0 commit hash
 ed56487 PROG 101: Lab 0 completed (Week 0)
 e389a6c Submit and grade CS 190 Prep 0
 8096f22 Record PHYS 141 Lab 0 submission hash
 20644bc Submit and grade PHYS 141 Lab 0
-b9eb8cd Add week 0-4 submission templates
-9c8f736 Start fresh: repository reset with no submitted answers
 ```
-
-> Pending: the two CS 101 Lab 0 commits (`hello.py`, then `temperature.py`, `calculator.py`, and this reflection) are made in Part 4. After committing, `git log --oneline` will list their hashes at the top.
 
 ---
 
