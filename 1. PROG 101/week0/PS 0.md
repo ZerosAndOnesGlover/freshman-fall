@@ -4,9 +4,9 @@ course: PROG 101
 component: Problem Sets
 possible: 100
 score:
-status: not-started
+status: submitted
 submitted:
-source: "Problem Set 0.md"
+source: Problem Set 0.md
 ---
 
 # PROG 101 · PS 0
@@ -21,13 +21,7 @@ source: "Problem Set 0.md"
 
 ## Collaboration and Help
 
-*Required. Discussion of co/* hello.c */
-#include <stdio.h>
-
-int main(void) {
-    printf("Hello, world!\n");
-    return 0;
-}ncepts is allowed; code must be written independently.*
+*Required. Discussion of concepts is allowed; code must be written independently.*
 
 | | Which problems |
 |---|---|
@@ -53,42 +47,44 @@ gcc -Wall -Wextra -Werror -pedantic -std=c11 -g hello.c -o hello
 **Output:**
 
 ```text
-
+Hello, world!
+I am a C programmer.
 ```
 
 ### 1.2 The four stages (15 pts)
 
-| File | What it contains | Text or binary? |
-|---|---|---|
-| `hello.i` | | |
-| `hello.s` | | |
-| `hello.o` | | |
-| `hello_manual` | | |
+| File           | What it contains             | Text or binary? |
+| -------------- | ---------------------------- | --------------- |
+| `hello.i`      | preprocessor and source code | Text            |
+| `hello.s`      | assembly code                | Text            |
+| `hello.o`      | machine code                 | Binary          |
+| `hello_manual` | machine code                 | Binary          |
 
 **Output of `./hello_manual`:**
 
 ```text
-
+Hello, world!
+I am a C programmer.
 ```
-
+Same output as `./hello`
 ### 1.3 Preprocessor expansion (5 pts)
 
-| File | Lines |
-|---|---|
-| `hello.c` | |
-| `hello.i` | |
+| File      | Lines |
+| --------- | ----- |
+| `hello.c` | 8     |
+| `hello.i` | 846   |
 
 **Explanation:**
 
-
+The file `hello.i` is much longer than `hello.c` because the preprocessor copies the code from the header file into the top of the code at this stage thereby spamming the code file with the implementation details of several code files from the header (e.g. `stdio.h`)
 
 ### 1.4 Classify the error (5 pts)
 
 | Error | Stage | Fix |
 |---|---|---|
-| `hello.c:1:18: error: missing terminating > character` | | |
-| `hello.c:7:14: error: expected ';' before 'return'` | | |
-| `undefined reference to 'sqrt'` | | |
+| `hello.c:1:18: error: missing terminating > character` | Preprocessor | Change `#include <stdio.h` to `#include <stdio.h>` by adding the missing `>`. |
+| `hello.c:7:14: error: expected ';' before 'return'` | Compiler | Add the missing semicolon at the end of the statement before `return`. |
+| `undefined reference to 'sqrt'` | Linker | Include `<math.h>` for the declaration and link with `-lm` so the linker can find `sqrt`. |
 
 ---
 
@@ -99,18 +95,32 @@ gcc -Wall -Wextra -Werror -pedantic -std=c11 -g hello.c -o hello
 **Output:**
 
 ```text
-
++--------------------------------------+
+|       PROG 101 Student Profile       |
++--------------------------------------+
+|  Name:    Adebayo Glover             |
+|  ID:      20260001                   |
+|  Year:    2006                       |
+|  Course:  PROG 101                   |
++--------------------------------------+
 ```
 
 **Width check:** `./info | awk '{ print length }'`
 
 ```text
-
+40
+40
+40
+40
+40
+40
+40
+40
 ```
 
 **Notes on the `#define` constants and field alignment:**
 
-
+`name`, `studentID`, and `year` are defined once with `#define` and inserted into the `printf` calls. The card is 40 characters wide on every line; the field lines use fixed left padding so the values and the right border line up.
 
 ---
 
@@ -122,11 +132,11 @@ gcc -Wall -Wextra -Werror -pedantic -std=c11 -g hello.c -o hello
 
 | # | Line | What is wrong | Category | Fix |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
+| 1 | 1 | `#include <stdio.h` is missing the closing `>`. | Preprocessor | Change to `#include <stdio.h>`. |
+| 2 | 9 | `int b = 2` is missing a semicolon. | Compiler (syntax) | Change to `int b = 2;`. |
+| 3 | 14 | `%d` is used for a `double` (`ratio`). | Compiler (format/type) | Use `%f` for `ratio`. |
+| 4 | 5, 16 | `compute` is declared and called but never defined. | Linker | Remove the declaration and the call/print that uses it. |
+| 5 | 10 | The program subtracts `a - b` instead of adding. | Logic | Change to `int sum = a + b;`. |
 
 ### Fixed Program
 
@@ -140,28 +150,30 @@ gcc -Wall -Wextra -Werror -pedantic -std=c11 -g fixed.c -o fixed
 **Output:**
 
 ```text
-
+Version: 2
+Ratio: 0.750000
+Sum: 9
 ```
 
 ---
 
 ## Makefile Requirement
 
-- [ ] Builds all three programs: `hello`, `info`, and `fixed`
-- [ ] Includes a `clean` target
-- [ ] Uses the course build line for every program
+- [x] Builds all three programs: `hello`, `info`, and `fixed`
+- [x] Includes a `clean` target
+- [x] Uses the course build line for every program
 
 ---
 
 ## Files Submitted
 
-- [ ] `hello.c`
-- [ ] `info.c`
-- [ ] `fixed.c`
-- [ ] `broken.c` — unchanged copy
-- [ ] `pipeline_report.md`
-- [ ] `error_log.md`
-- [ ] `Makefile`
+- [x] `hello.c`
+- [x] `info.c`
+- [x] `fixed.c`
+- [x] `broken.c` — unchanged copy
+- [x] `pipeline_report.md`
+- [x] `error_log.md`
+- [x] `Makefile`
 
 ---
 
@@ -171,9 +183,7 @@ gcc -Wall -Wextra -Werror -pedantic -std=c11 -g fixed.c -o fixed
 |---|---|
 | **Commit hash** | |
 
-**Reflection:** What was the most surprising thing you learned this week?
-
-
+**Reflection:** The most surprising part was that a broken program can fail at different stages: some errors stop preprocessing or compiling, one only appears at link time, and the wrong-sum bug still compiled and ran. Seeing the four pipeline files also made `#include` concrete because `hello.i` showed the header expansion.
 
 ---
 
