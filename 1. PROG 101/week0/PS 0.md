@@ -3,9 +3,9 @@ assessment: PS 0
 course: PROG 101
 component: Problem Sets
 possible: 100
-score:
+score: 100
 status: submitted
-submitted:
+submitted: 2026-12-22
 source: Problem Set 0.md
 ---
 
@@ -27,7 +27,7 @@ source: Problem Set 0.md
 |---|---|
 | **Discussed with a classmate** | |
 | **Asked a TA** | |
-| **Used course notes or references** | |
+| **Used course notes or references** | L01–L03, Lab 0 handout, Problem Set 0 brief |
 
 ---
 
@@ -181,7 +181,7 @@ Sum: 9
 
 | | |
 |---|---|
-| **Commit hash** | |
+| **Commit hash** | 7ee8d14 |
 
 **Reflection:** The most surprising part was that a broken program can fail at different stages: some errors stop preprocessing or compiling, one only appears at link time, and the wrong-sum bug still compiled and ran. Seeing the four pipeline files also made `#include` concrete because `hello.i` showed the header expansion.
 
@@ -193,8 +193,10 @@ Sum: 9
 
 | | |
 |---|---|
-| **Score** | ___ / 100 |
-| **Percent** | ___ |
-| **Graded** | ___ |
+| **Score** | 100 / 100 |
+| **Percent** | 100% |
+| **Graded** | 2026-12-22 |
 
 **Feedback** *(for each point lost: what went wrong, why it was tempting, one follow-up question)*:
+
+Full marks. P1: all four stages run separately with correct contents and text/binary labels, `wc -l` recorded with the `#include` explanation, and all three errors classified by stage with correct fixes. P2: `#define` macros used for name, ID and year, every line exactly 40 characters (verified with `awk`), clean build; the year `2006` is acceptable as your own information. P3: all five errors documented with line, category and fix, and `fixed.c` builds clean and prints `Version: 2`, `Ratio: 0.750000`, `Sum: 9`. The Makefile builds all three programs and has a working `clean` target.
